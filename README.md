@@ -1,54 +1,120 @@
 
-# Calendar & Leap-Year Utility
+# 📅 Calendar & Leap-Year Utility
 
-## Project Description
-A Java-based application that validates dates and provides useful calendar information.
+A Java-based calendar application that validates dates and provides useful calendar information.
 
-## Problem Statement
-Given a date, validate it and report:
-- Whether the year is a leap year
+## 📌 Problem Statement
+
+Given a date, validate it (reject impossible dates), then report:
 - The day of the week
 - The day number in the year
-- The number of days remaining in the year
+- How many days remain in the year
+- Whether the year is a leap year
 
-## Technologies Used
+## 🎯 Objectives
+
+- Validate user-entered dates.
+- Identify leap years accurately.
+- Calculate the day number within a year.
+- Calculate the remaining days.
+- Find the weekday for a given date.
+
+## 🛠️ Technologies Used
+
 - Java
 - Visual Studio Code
-- Git and GitHub
+- Git
+- GitHub
 
-## Concepts Used
-- Classes and Objects
-- Methods
-- If-Else Statements
-- Arrays
-- Loops
-- Operators
-- Leap-Year Logic
+## 📚 Concepts Used
 
-## Project Structure
-- Main.java – Handles user input and output.
-- CalendarUtility.java – Performs calendar calculations.
+| Concept | Application |
+|---|---|
+| Classes and Objects | CalendarUtility class |
+| Methods | Separate calculation methods |
+| Arrays | Stores days in each month |
+| If-Else | Leap-year and date validation |
+| Loops | Day-number calculation |
+| Operators | Date and leap-year calculations |
 
-## How to Run
+## 📂 Project Structure
 
-Compile:
+```text
+CalendarLeapYearUtility/
+│
+├── Main.java
+├── CalendarUtility.java
+├── README.md
+├── .gitignore
+└── report/
+```
+
+## ▶️ How to Run
+
+### Step 1: Compile
+
+```bash
 javac Main.java CalendarUtility.java
+```
 
-Run:
+### Step 2: Execute
+
+```bash
 java Main
+```
 
-## Sample Input
+## 🧪 Sample Test Cases
+
+### Test Case 1: Normal Date
+
+Input:
+```text
 7
 12
 2026
+```
 
-## Sample Output
+Expected output:
+```text
 Valid Date: Yes
 Leap Year: No
 Day Number: 341
 Days Remaining: 24
 Day of Week: MONDAY
+```
 
-## Conclusion
-This project demonstrates Java programming concepts
-through a practical calendar utility application.
+### Test Case 2: Leap Year
+
+Input:
+```text
+29
+2
+2024
+```
+
+Expected output:
+```text
+Valid Date: Yes
+Leap Year: Yes
+Day Number: 60
+Days Remaining: 306
+Day of Week: THURSDAY
+```
+
+### Test Case 3: Invalid Date
+
+Input:
+```text
+29
+2
+2025
+```
+
+Expected output:
+```text
+Invalid Date!
+```
+
+## 🏁 Conclusion
+
+This project demonstrates fundamental Java programming concepts through a practical calendar utility application. It provides experience in classes, objects, methods, arrays, loops, conditional statements and date calculations.
