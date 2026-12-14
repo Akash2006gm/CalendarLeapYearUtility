@@ -54,13 +54,13 @@ CalendarLeapYearUtility/
 ### Step 1: Compile
 
 ```bash
-javac Main.java CalendarUtility.java
+javac -d output src/*.java
 ```
 
 ### Step 2: Execute
 
 ```bash
-java Main
+java -cp output Main
 ```
 
 ## 🧪 Sample Test Cases
