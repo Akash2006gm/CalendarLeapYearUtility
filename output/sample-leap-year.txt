@@ -1,0 +1,16 @@
+
+==================================
+   CALENDAR & LEAP YEAR UTILITY
+==================================
+Enter day: 29
+Enter month: 2
+Enter year: 2024
+
+========== DATE DETAILS ==========
+Entered Date: 29/2/2024
+Valid Date: Yes
+Leap Year: Yes
+Day Number: 60
+Days Remaining: 306
+Day of Week: THURSDAY
+==================================
